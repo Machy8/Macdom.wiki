@@ -53,7 +53,7 @@ Macdom for Nette is preprocessor for Latte templates working like a filter.
 			<div id="wrapper">
 				Content from template
 			</div>
-			<script async="" type="text/javascript" src="//nette.github.io/resources/js/netteForms.min.js"></script>
+			<script async="" type="text/javascript" src="http://www.nette.github.io/resources/js/netteForms.min.js"></script>
 		</body>
 	</html>
         
