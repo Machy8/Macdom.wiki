@@ -36,7 +36,7 @@ Important is to set the number of **tabulator length** in your editor twice bigg
 *Example:*
 
 	div (0 spaces + 0 tabulators)
-	    div (4 spaces + 0 tabulator)
+	    div (4 spaces + 0 tabulators)
 			div (0 spaces + 1 tabulator)
 				div (4 spaces + 1 tabulator)
 					div (0 spaces + 2 tabulators)
