@@ -10,7 +10,7 @@ Macdom for Nette is preprocessor for Latte templates working like a filter.
 * Minifie your code with replicator
 * Use shortcuts for tags and attributes
 * Define class by dot and id by hash
-* Write text wherever you want
+* Write a text wherever you want
 
 ##Sample
 *(For upcoming v1.1)*
