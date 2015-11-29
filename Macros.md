@@ -14,7 +14,7 @@ Prefix for all macro functions is *macro* and this function have only one option
         return $something;
     }
 
-##Example with link tag:
+##Example with a link tag:
 
 *CoreMacros.php:*
 
