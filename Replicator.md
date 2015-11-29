@@ -71,6 +71,24 @@ If the registered line has a selector then the line is replicated only if there 
     Second
     <div class="block">Third</div>
 
+###Destructor
+Destructor is used when we want to deregister line content and it must be on the same level on which the line content was registered.
+
+*Example:*
+
+    @ div .registered
+    Text inside 1
+    Text inside 2
+    /@
+    Just a text
+
+
+*Result:*
+
+    <div class="registered">Text inside 1</div>
+    <div class="registered">Text inside 2</div>
+    Just a text
+
 ##Other examples
 
 ###Combination
