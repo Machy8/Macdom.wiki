@@ -1,4 +1,4 @@
-Non-compiled areas are places where the code is not compiled.
+Non-compiled areas are places where the code is not being compiled.
 
 ##Skip tag
 Skip tags are used on places, where we dont want to compile the code. The skip tag cannot be in another skip tag. You can change the name of this tag in the *Compiler.php* class.
