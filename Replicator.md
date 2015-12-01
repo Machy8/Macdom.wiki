@@ -13,120 +13,119 @@ Replicator replicates lines content according to levels. Lines are replicated on
 If there is only @ at the begining of the actual compiled line then its content will be used on each following line that is on the same level, is not empty and is without the registered line selector.
 
 *Example:*
-
-    @ div .block
-    First
-    Second
-    Third
-
+````
+@ div .block
+First
+Second
+Third
+````
 *Result:*
-
-    <div class="block">First</div>
-    <div class="block">Second</div>
-    <div class="block">Third</div>
-
+````
+<div class="block">First</div>
+<div class="block">Second</div>
+<div class="block">Third</div>
+````
 Replicator also allows you to use variables in the registered content. Each "variable place" is marked with *[@]* on the registered line and the content that will replace this mark must be within *[]*. 
 
 *Example:*
-
-    @ div #[@] .block
-    [first] First
-    [second] Second
-    [third] Third
-
+````
+@ div #[@] .block
+[first] First
+[second] Second
+[third] Third
+````
 *Result:*
-
-    <div id="first" class="block">First</div>
-    <div id="second" class="block">Second</div>
-    <div id="third" class="block">Third</div>
-
+````
+<div id="first" class="block">First</div>
+<div id="second" class="block">Second</div>
+<div id="third" class="block">Third</div>
+````
 If there is more than one "variable place" then "replacements" must be in the order in which they are on the registered line.
 
 *Example:*
-
-    @ div #[@] .block[@]
-    [first] [1] First
-    [second] [2] Second
-    [third] [3] Third
-
+````
+@ div #[@] .block[@]
+[first] [1] First
+[second] [2] Second
+[third] [3] Third
+````
 *Result:*
-
-    <div id="first" class="block1">First</div>
-    <div id="second" class="block2">Second</div>
-    <div id="third" class="block3">Third</div>
-
+````
+<div id="first" class="block1">First</div>
+<div id="second" class="block2">Second</div>
+<div id="third" class="block3">Third</div>
+````
 ###@ + selector
 If the registered line has a selector then the line is replicated only if there is the selector on the begining of the actual compiled line.
 
 *Example:*
-
-    @block div .block
-    block First
-    Second
-    block Third
-
+````
+@block div .block
+block First
+Second
+block Third
+````
 *Result:*
-
-    <div class="block">First</div>
-    Second
-    <div class="block">Third</div>
-
+````
+<div class="block">First</div>
+Second
+<div class="block">Third</div>
+````
 ###Destructor
 Destructor is used when we want to deregister line content and it must be on the same level on which the line content was registered.
 
 *Example:*
-
-    @ div .registered
-    Text inside 1
-    Text inside 2
-    /@
-    Just a text
-
-
+````
+@ div .registered
+Text inside 1
+Text inside 2
+/@
+Just a text
+````
 *Result:*
-
-    <div class="registered">Text inside 1</div>
-    <div class="registered">Text inside 2</div>
-    Just a text
-
+````
+<div class="registered">Text inside 1</div>
+<div class="registered">Text inside 2</div>
+Just a text
+````
 ##Other examples
 
 ###Combination
-
-    @ div .a
-    @block div .b
-    Div A1
-    block B1
-    Div A2
-    block B2
-
+````
+@ div .a
+@block div .b
+A1
+block B1
+A2
+block B2
+````
 *Result:*
-    
-    <div class="a">A1</div>
-    <div class="b">B1</div>
-    <div class="a">A2</div>
-    <div class="b">B2</div>
-
+````   
+<div class="a">A1</div>
+<div class="b">B1</div>
+<div class="a">A2</div>
+<div class="b">B2</div>
+````
 ###With different levels
-
-    @panel div .panel
-        @ h1 .title
-        @about p .text
-
-    panel
-        Title 1
-        about Text 1
-    panel
-        Title 2
-        about Text 2
-
+````
+@panel div .panel
+    @ h1 .title
+    @about p .text
+panel
+   Title 1
+   about Text 1
+panel
+   Title 2
+   about Text 2
+````
 *Result:*
-    
-    <div class="panel">
-        <h1 class="title">Title 1</h1>
-        <p class="text">Text 1</p>
-    </div>
-    <div class="panel">
-        <h1 class="title">Title 2</h1>
-        <p class="text">Text 2</p>
-    </div>
+````    
+<div class="panel">
+    <h1 class="title">Title 1</h1>
+    <p class="text">Text 1</p>
+</div>
+<div class="panel">
+    <h1 class="title">Title 2</h1>
+    <p class="text">Text 2</p>
+</div>
+````
