@@ -2,7 +2,7 @@ Macros in Macdom are "prearranged code". All macros are in the *CoreMacros.php* 
 
 ##How to add your own macro
 
-First parameter of the function *addMacro* is the name of the function and it must start with a lowercase letter. The second parameter is the macro selector.
+First parameter of the function *addMacro* is the name of the function. The second parameter is the macro selector.
 
 Prefix for all macro functions is *macro* and this function have only one optional parameter and that is *$line*. It is the rest of the content of the actual compiled line after macro selector. See the example below. 
 
