@@ -14,6 +14,8 @@ Prefix for all macro functions is *macro* and this function have only one option
         return $something;
     }
 
+You can also add your macro via [function](https://github.com/Machy8/Macdom-for-Nette/wiki/Customization#macros).
+
 ##Example with a link tag:
 
 *CoreMacros.php:*
