@@ -1,5 +1,3 @@
-**Upcoming documentation for v1.1**
-
 #About
 Macdom for Nette is preprocessor for Latte templates working like a filter.
 
@@ -13,7 +11,6 @@ Macdom for Nette is preprocessor for Latte templates working like a filter.
 * Write text wherever you want
 
 ##Sample
-*(For upcoming v1.1)*
 ````
 !5
 html
