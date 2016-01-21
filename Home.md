@@ -1,5 +1,5 @@
 #About
-Macdom for Nette is preprocessor for Latte templates working like a filter.
+Macdom is HTML and template preprocessor.
 
 ##Try it!
 * Forget on close tags, use levels
