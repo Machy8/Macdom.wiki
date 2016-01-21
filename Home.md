@@ -11,6 +11,7 @@ Macdom for Nette is preprocessor for Latte templates working like a filter.
 * Write text wherever you want
 
 ##Sample
+(code in brackets *{...}* is [Latte syntax](https://github.com/nette/latte))
 ````
 !5
 html
