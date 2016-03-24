@@ -62,6 +62,5 @@ $macdom->addElements([
     'disabled', 'readonly'
 ])->spacesPerIndent(4)
   ->indentMethod(1);
-$template->getLatte()->setLoader($macdom);
 ...
 ````
