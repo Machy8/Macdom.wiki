@@ -17,8 +17,8 @@ Macdom is HTML and template preprocessor.
 html
 	head
 		utf-8
-		viewport $width=device-width
-		favicon ${$basePath}/favicon.ico;
+		viewport width=device-width
+		favicon {$basePath}/favicon.ico;
 		title Nette web
 	body
 		h1 #title .titles .main-title Hello world
