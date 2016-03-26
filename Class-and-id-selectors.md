@@ -4,7 +4,7 @@ Class and id selectors have the same syntax as in CSS.
 * class = **.**
 
 ##Class selectors
-Class selectors are synchronized with html class attributes.
+Class selectors is synchronized with html class attribute.
 
 *Example:*
 
