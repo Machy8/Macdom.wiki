@@ -8,27 +8,29 @@ You can also combine those options. The text will be connected with a space auto
 *Example:*
 ```
 b Bold
-p
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit...
-div Number
-    one
-div Lorem
-    ipsum
-    dolor
-    sit
-    amet
-div Lorem-
-    ipsum
-    dolor-
-    sit
-    /amet
+
+b
+  bold
+
+span <b>Bold</b>
+
+span
+  <b>Bold</b>
+
+span Some <b>bold</b> text.
+
+span Some
+  <b>bold</b>
+  text.
 ```
 
 *Result:*
 ```
 <b>Bold</b>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-<div>Number one</div>
-<div>Lorem ipsum dolor sit amet</div>
-<div>Lorem-ipsum dolor-sit/amet</div>
+
+<b>Bold</b>
+
+<span>
+</span>
+
 ```
