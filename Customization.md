@@ -1,4 +1,4 @@
-All customizations must be done before compilation. See an example below.
+All customizations must be set before the compilation starts. See an example below.
 
 ##Elements
 * **fn:** addElements
@@ -36,18 +36,27 @@ addMacro('title1', function($line){
 ##Indent method
 * **fn:** indentMethod
 * **parameters:** id of the method
+ * **posible keys:** 1 - only spaces, 2 only tabulators, 3 combined (default)
 ````
 indentMethod(3);
 ````
 ##Spaces per indent
 * **fn:** spacesPerIndent
-* **parameters:** number of spaces per indent
+* **parameters:** number of spaces per indent (4 is the default number)
 ````
 spacesPerIndent(4)
 ````
+##Code compression
+* **name:** compressCode
+* **parameters:** optional boolean
+
+````
+compressCode() // the code will be compressed
+compressCode(TRUE) // the code will be compressed
+compressCode(FALSE) // the code will NOT be compressed
+````
 #Example
 ````
-...
 $macdom = new \Machy8\Macdom\Loader;
 $macdom->addElements([
    'svg' => [
@@ -61,6 +70,6 @@ $macdom->addElements([
 ])->addBooleanAttributes([
     'disabled', 'readonly'
 ])->spacesPerIndent(4)
-  ->indentMethod(1);
-...
+  ->indentMethod(1)
+  ->compressCode();
 ````
