@@ -40,7 +40,7 @@ Replicator also allows you to use variables in the registered content. Each "var
 <div id="second" class="block">Second</div>
 <div id="third" class="block">Third</div>
 ````
-If there is more than one "variable place" then "replacements" must be in the order in which they are on the registered line.
+If there is more than one "variable place" then "replacements" must be in that order in which they are on the registration line.
 
 *Example:*
 ````
@@ -56,7 +56,7 @@ If there is more than one "variable place" then "replacements" must be in the or
 <div id="third" class="block3">Third</div>
 ````
 ###@ + selector
-If the registered line has a selector then the line is replicated only if there is the selector on the begining of the actual compiled line.
+If the registered line has a selector then the line is replicated only if there is the selector on the begining of the actual compiled line and the line is on the same level where was the line registered.
 
 *Example:*
 ````
