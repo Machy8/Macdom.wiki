@@ -7,18 +7,24 @@ You can also combine those options. The text will be connected with a space auto
 
 *Example:*
 ```
+// 1
 b Bold
 
+// 2
 b
   bold
 
+// 3
 span <b>Bold</b>
 
+// 4
 span
   <b>Bold</b>
 
+// 5
 span Some <b>bold</b> text.
 
+// 6
 span Some
   <b>bold</b>
   text.
@@ -26,11 +32,18 @@ span Some
 
 *Result:*
 ```
+// 1. & 2.
 <b>Bold</b>
 
-<b>Bold</b>
-
+// 3. & 4.
 <span>
+  <b>Bold</b>
 </span>
 
+// 5. & 6.
+<span>
+  Some
+  <b>bold</b>
+  text.
+</span>
 ```
