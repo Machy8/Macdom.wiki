@@ -2,8 +2,9 @@
 
 * On the same line as the tag is => good for a short text => text in a link
 * On the next nested line => long text => paragraph in an article
+* Or combination of previous options
 
-You can also combine those options. The text will be connected with a space automatically. If there is a special character (- _ : | / \ +) on the line or if the tag is being connected to the text then the space will not be added.
+If you want to combine the text from one line or text behind the tag with the text on another line and you want to add space before those two lines you only need to add the space on the previous line because non printable characters are removed from the left side.
 
 *Example:*
 ```
