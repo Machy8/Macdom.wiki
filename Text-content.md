@@ -13,7 +13,7 @@ b Bold
 
 // 2
 b
-  bold
+  Bold
 
 // 3
 span <b>Bold</b>
