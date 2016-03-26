@@ -1,59 +1,55 @@
 #About
-Macdom is HTML and template preprocessor.
+Macdom is HTML preprocessor and it works like a filter so you can use it in any template engine.
 
 ##Try it!
-* Forget on close tags, use levels
-* Create your code more clearer by using quick attributes
+* Forget on close tags and brackets => use levels
+* Create your code more clearer and intuitive by using quick attributes
 * Save your time by using macros
 * Minifie your code with replicator
-* Use shortcuts for tags and attributes
-* Define class by dot and id by hash
-* Write text wherever you want
+* Use shortcuts for class and id attributes
+* Write text wherever you want and however you want
+* Combine text with html or php code without any limitation
 
 ##Sample
-(code in brackets *{...}* is [Latte syntax](https://github.com/nette/latte))
 ````
 !5
 html
 	head
 		utf-8
 		viewport width=device-width
-		favicon {$basePath}/favicon.ico;
-		title Nette web
+		favicon includes/favicon.ico
+		title Macdom example
 	body
 		h1 #title .titles .main-title Hello world
 		nav
 			@ a $http://www.[@].com $blank Link on -
-			[google] Google
+			[google] .first-link Google
 			[yahoo] Yahoo
 			[github] Github	
-		div #wrapper
-			{include content}
-		{block scripts}
-		js-async http://www.nette.github.io/resources/js/netteForms.min.js
-		{/block}
+		div #wrapper Some text <b>here</b>.
+		js-async //code.jquery.com/jquery-1.12.0.min.js
 ````
 ###Result
 ````
 <!DOCTYPE html>
 <html>
 	<head>
-		<meta charset="utf-8">
-		<meta content="width=device-width" name="viewport">
-		<link rel="shortcut icon" href="/test/www/favicon.ico">
-		<title>Nette web</title>
+		<meta charset="utf-8" />
+		<meta content="width=device-width" name="viewport" />
+		<link rel="shortcut icon" href="includes/favicon.ico" />
+		<title>Macdom example</title>
 	</head>
 	<body>
 		<h1 id="title" class="titles main-title">Hello world</h1>
 		<nav>
-			<a target="blank" href="http://www.google.com">Link on - Google</a>
+			<a target="blank" href="http://www.google.com" class="first-link">Link on - Google</a>
 			<a target="blank" href="http://www.yahoo.com">Link on - Yahoo</a>
 			<a target="blank" href="http://www.github.com">Link on - Github</a>
 		</nav>
 		<div id="wrapper">
-			Content from template
+			Some text <b>here</b>.
 		</div>
-		<script async="" type="text/javascript" src="http://www.nette.github.io/resources/js/netteForms.min.js"></script>
+		<script async="" type="text/javascript" src="//code.jquery.com/jquery-1.12.0.min.js"></script>
 	</body>
 </html>
 ````
