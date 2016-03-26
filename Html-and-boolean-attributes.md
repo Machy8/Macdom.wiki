@@ -1,13 +1,14 @@
-Html attributes are possible without or with double quotation marks.
-* id=myId
-* id="myId"
-
-Class attribues are synchronized with short selectors (.class).
-
-Boolean attributes are the same as in normal html.
+##Html attributes
+Html attributes are possible with or without double quotation marks. Class attribues are synchronized with short selectors (.class).
 
 ````
-input disabled readonly
+div id=myId => <div id=myId></div>
+div id="myId" => <div id="myId"></div>
+div class=myClass .myClass2 => <div class="myClass myClass2"></div>
 ````
 
-You can add another boolean attributes via [function](https://github.com/Machy8/Macdom-for-Nette/wiki/Customization#boolean-attributes).
+##Boolean attributes 
+Boolean attributes are the same as in normal html. You can add another boolean attributes via [function](https://github.com/Machy8/Macdom-for-Nette/wiki/Customization#boolean-attributes).
+````
+input $text disabled readonly => <input type="text" disabled readonly />
+````
