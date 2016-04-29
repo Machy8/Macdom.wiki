@@ -45,14 +45,14 @@ qkAttributes: ['href', 'target', 'role'] => a $www.google.com $blank Text parame
 qkAttributes: ['target', 'href', 'role'] => a $blank $www.google.com Text parameter
 ```
 If you want to add for example only the third attribute you can write it like this:
-```
+``` Slim
 a $null $null $button Just a button
 ```
 or use the index of the attribute:
-```
+``` Slim
 a 3$button Just a button
 ```
 Is posible to combine those options:
-```
+``` Slim
 input $text 3$Placeholder here;
 ```
