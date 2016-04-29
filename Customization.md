@@ -61,9 +61,9 @@ $m->setup->finallCodeIndentation = "spaces";
 $m->setup->indentMethod = 2;
 
 // No-compile/skip areas - regular expression that match a line or the start/end of the line which inner content will not be compiled
-$m->setup->ncaRegExpInlineTags = ['\<(?:skipthisarea) *[^>]*\>.*\<\/skipthisarea\>'];
-$m->setup->ncaRegExpOpenTags = ['\<(?:skipthisarea) *[^>]*\>'];
-$m->setup->ncaCloseTags = ['</skipthisarea>'];
+$m->setup->ncaRegExpInlineTags = ['\<(?:skipthisarea) *[^>]*\>.*\<\/skipthisarea\>']; // Will not compile the code between <skipthisarea></skipthisarea>
+$m->setup->ncaRegExpOpenTags = ['\<(?:skipthisarea) *[^>]*\>']; // Will start the area for <skipthisarea>
+$m->setup->ncaCloseTags = ['</skipthisarea>']; // Will end the area for <skipthisarea>
 
 // Prefer xhtml
 $m->setup->preferXhtml = TRUE;
