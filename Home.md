@@ -14,7 +14,7 @@ Macdom is an HTML preprocessor that works like a filter so you can use it in any
 ```` Slim
 !5
 html
-	head
+head
 	utf-8
 	viewport width=device-width
 	favicon includes/favicon.ico
