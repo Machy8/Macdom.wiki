@@ -74,7 +74,7 @@ $m->setup->removeBooleanAttributes = 'disabled required';
 // Remove elements
 $m->setup->removeElements = 'div a span table';
 
-// Remove Macros
+// Remove macros
 $m->setup->removeMacros = '!5 utf-8 js';
 
 // Add elements, that will be skipped
