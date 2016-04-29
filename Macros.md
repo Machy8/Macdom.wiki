@@ -13,43 +13,43 @@ Macros in Macdom are "prearranged code". All default macros are in the *CoreMacr
 
 **charset** *utf-8*
 
-`<meta charset="utf-8" />`
+`<meta charset="utf-8">`
 
 **utf-8**
 
-`<meta charset="utf-8" />`
+`<meta charset="utf-8">`
 
 **keywords** *keyword1, keyword2*
 
-`<meta name="Keywords" content="keyword1, keyword2" />`
+`<meta name="Keywords" content="keyword1, keyword2">`
 
 **description** *Short description*
 
-`<meta name="Description" content="Short description" />`
+`<meta name="Description" content="Short description">`
 
 **author** *Vladimír Macháček*
 
-`<meta name="Author" content="Vladimír Macháček" />`
+`<meta name="Author" content="Vladimír Macháček">`
 
 **viewport** *width=device-width*
 
-`<meta name="viewport" content="width=device-width" />`
+`<meta name="viewport" content="width=device-width">`
 
 **fb** *title Short title*
 
-`<meta property="og:title" content="Short title" />`
+`<meta property="og:title" content="Short title">`
 
 **tw** *creator @8machy*
 
-`<meta name="twitter:creator" content="8machy" />`
+`<meta name="twitter:creator" content="8machy">`
 
 **css** *path/to/style.css*
 
-`<link rel="stylesheet" type="text/css" href="path/to/style.css" />`
+`<link rel="stylesheet" type="text/css" href="path/to/style.css">`
 
 **favicon** *favicon.ico*
 
-`<link rel="shortcut icon" href="favicon.ico" />`
+`<link rel="shortcut icon" href="favicon.ico">`
 
 **js** *somescript.js*
 
@@ -63,11 +63,11 @@ Macros in Macdom are "prearranged code". All default macros are in the *CoreMacr
 
 `<!-- Inline comment here -->`
 
-**/** Openning html comment
+/* Openning html comment
 
 `<!--`
 
-**\\** Closing...
+*/ Closing...
 
 `-->`
 
