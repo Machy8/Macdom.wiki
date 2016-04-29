@@ -1,36 +1,36 @@
 #About
-Macdom is HTML preprocessor and it works like a filter so you can use it in any template engine.
+Macdom is an HTML preprocessor that works like a filter so you can use it in any template engine and implement it into already existing project.
 
 ##Try it!
 * Forget on close tags and brackets => use levels
-* Create your code more clearer and intuitive by using quick attributes
-* Save your time by using macros
-* Minifie your code with replicator
-* Use shortcuts for class and id attributes
+* Use shortcuts for class, id and data attributes
 * Write text wherever you want and however you want
-* Combine text with html or php code without any limitation
+* Try something extra
+ * Use quick attributes for the most common attributes
+ * Explore and use macros
+ * Write your code more flexible with replicator
 
 ##Sample
-````
+```` Slim
 !5
 html
 	head
-		utf-8
-		viewport width=device-width
-		favicon includes/favicon.ico
-		title Macdom example
-	body
-		h1 #title .titles .main-title Hello world
-		nav
-			@ a $http://www.[@].com $blank Link on -
-			[google] .first-link Google
-			[yahoo] Yahoo
-			[github] Github	
-		div #wrapper Some text <b>here</b>.
-		js-async //code.jquery.com/jquery-1.12.0.min.js
+	utf-8
+	viewport width=device-width
+	favicon includes/favicon.ico
+	title Macdom example
+body
+	h1 #title .titles .main-title Hello world
+	nav
+		@ a $http://www.[@].com $blank Link on -
+		[google] .first-link Google
+		[yahoo] Yahoo
+		[github] Github	
+	div #wrapper Some text <b>here</b>.
+	js-async //code.jquery.com/jquery-1.12.0.min.js
 ````
 ###Result
-````
+```` html
 <!DOCTYPE html>
 <html>
 	<head>
