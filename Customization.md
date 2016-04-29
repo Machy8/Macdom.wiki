@@ -1,75 +1,90 @@
-All customizations must be set before the compilation starts. See an example below.
+All customizations must be set before the compilation starts.
 
-##Elements
-* **fn:** addElements
-* **parameters:** array with elements
- * **possible keys:** qkAttributes [], unpaired
-````
-addElements([
-   'svg' => [
-      'qkAttributes' => ['width', 'height']
-   ],
-   'element2',
-   'element3' => [
-       'unpaired',
-       'qkAttributes' => ['width', 'height']
-   ]
-]);
-````
+**Examples:**
+```` PHP
+$m = new new \Machy8\Macdom\Loaders\Loader;
 
-##Boolean attributes
-* **name:** addBooleanAttributes
-* **parameters:** array with attributes
-````
-addBooleanAttributes([
-    'disabled', 'readonly' ...
-])
-````
-##Macros
-* **fn:** addMacro
-* **parameters:** macroId, function
-````
-addMacro('title1', function($line){
-    return '<h1>'.$line.'</h1>';
-});
-````
-##Indent method
-* **fn:** indentMethod
-* **parameters:** id of the method
- * **posible keys:** 1 - only spaces, 2 only tabulators, 3 combined (default)
-````
-indentMethod(3);
-````
-##Spaces per indent
-* **fn:** spacesPerIndent
-* **parameters:** number of spaces per indent (4 is the default number)
-````
-spacesPerIndent(4)
-````
-##Code compression
-* **name:** compressCode
-* **parameters:** optional boolean
+// Add boolean attributes
+$m->setup->addBooleanAttributes = 'first second third';
 
-````
-compressCode() // the code will be compressed
-compressCode(TRUE) // the code will be compressed
-compressCode(FALSE) // the code will NOT be compressed
-````
-#Example
-````
-$macdom = new \Machy8\Macdom\Loader;
-$macdom->addElements([
-   'svg' => [
-      'qkAttributes' => ['width', 'height']
-   ],
-   'element2',
-   'element3' => [
-       'unpaired',
-       'qkAttributes' => ['width', 'height']
-   ]
-])->addBooleanAttributes([
-    'disabled', 'readonly'
-])->spacesPerIndent(4)
-  ->indentMethod(1)
-  ->compressCode();
+// Add elements with settings
+$m->setup->addElements = [
+	'elementyx',	
+	'svg' => [
+		'qkAttributes' => ['width', 'height']
+	],
+	'elementxy' => [
+		'unpaired',
+		'qkAttributes' => ['data-somedata']
+	]
+];
+
+// Add Macros
+$inputFunction = function ($line) {
+	return '<input type="password" data-user="' . $line . '" placeholder="New password">';
+};
+$m->setup->addMacros = [
+	'title1' => function ($line) {
+		return '<h1>' . $line . '</h1>';
+	},
+	'passwordInput' => $inputFunction
+];
+
+// Boolean attributes with value => disabled="disabled"
+$m->setup->booleansWithValue = TRUE;
+
+// Change quick attributes
+$m->setup->changeQkAttributes = [
+	'a' => [
+		'target' => 'href',
+		'href' => 'target',
+	]
+];
+
+$m->setup->changeQkAttributes = [
+	'a' => [
+		'target' => NULL,
+		'href' => NULL
+	]
+];
+
+// Close self-closing tags => <input />
+$m->setup->closeSelfClosingTags = TRUE;
+
+// Compress compiled code
+$m->setup->compressCode = TRUE;
+
+// Finall code indentation character
+$m->setup->finallCodeIndentation = "spaces";
+
+// Indent method you will use in code 1 = spaces, 2 = tabulators, 3 = combined
+$m->setup->indentMethod = 2;
+
+// No-compile/skip areas - regular expression that match a line or the start/end of the line which inner content will not be compiled
+$m->setup->ncaRegExpInlineTags = ['\<(?:skipthisarea) *[^>]*\>.*\<\/skipthisarea\>'];
+$m->setup->ncaRegExpOpenTags = ['\<(?:skipthisarea) *[^>]*\>'];
+$m->setup->ncaCloseTags = ['</skipthisarea>'];
+
+// Prefer xhtml
+$m->setup->preferXhtml = TRUE;
+
+// Remove boolean attributes
+$m->setup->removeBooleanAttributes = 'disabled required';
+
+// Remove elements
+$m->setup->removeElements = 'div a span table';
+
+// Remove Macros
+$m->setup->removeMacros = '!5 utf-8 js';
+
+// Add elements, that will be skipped
+$m->setup->skipElements = 'div a span table';
+
+// Spaces per indent as you have in your editor or you want as one level
+$m->setup->spacesPerIndent = 8;
+
+// Switch off the automatical structuring of the html skeleton = html, head, body
+$m->setup->structureHtmlSkeleton = FALSE;
+
+$m->compile($someContent);
 ````
