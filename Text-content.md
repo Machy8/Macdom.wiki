@@ -7,7 +7,7 @@
 If you want to combine the text from one line or text behind the tag with the text on another line and you want to add space before those two lines you only need to add the space on the previous line because non printable characters are removed from the left side.
 
 *Example:*
-```
+``` Slim
 // 1
 b Bold
 
@@ -32,7 +32,7 @@ span Some
 ```
 
 *Result:*
-```
+``` html
 // 1. & 2.
 <b>Bold</b>
 
