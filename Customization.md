@@ -54,16 +54,14 @@ $m->setup->closeSelfClosingTags = TRUE;
 // Compress compiled code
 $m->setup->compressCode = TRUE;
 
+// Compress text
+$m->setup->compressText = TRUE;
+
 // Finall code indentation character
 $m->setup->finallCodeIndentation = "spaces";
 
 // Indent method you will use in code 1 = spaces, 2 = tabulators, 3 = combined
 $m->setup->indentMethod = 2;
-
-// No-compile/skip areas - regular expression that match a line or the start/end of the line which inner content will not be compiled
-$m->setup->ncaRegExpInlineTags = ['\<(?:skipthisarea) *[^>]*\>.*\<\/skipthisarea\>']; // Will not compile the code between <skipthisarea></skipthisarea>
-$m->setup->ncaRegExpOpenTags = ['\<(?:skipthisarea) *[^>]*\>']; // Will start the area for <skipthisarea>
-$m->setup->ncaCloseTags = ['</skipthisarea>']; // Will end the area for <skipthisarea>
 
 // Prefer xhtml
 $m->setup->preferXhtml = TRUE;
@@ -77,7 +75,7 @@ $m->setup->removeElements = 'div a span table';
 // Remove macros
 $m->setup->removeMacros = '!5 utf-8 js';
 
-// Add elements, that will be skipped
+// Add elements, that will be skipped - automatically generates areas that will not be compiled
 $m->setup->skipElements = 'div a span table';
 
 // Spaces per indent as you have in your editor or you want as one level
