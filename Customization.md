@@ -47,6 +47,11 @@ $m->setup->changeQkAttributes = [
 		'href' => NULL
 	]
 ];
+// Add quick attributes
+$m->setup->addQkAttributes = [
+	'div' => 'data-first data-second data-another',
+	'table' => 'data-blue id class'
+	];
 
 // Close self-closing tags => <input />
 $m->setup->closeSelfClosingTags = TRUE;
