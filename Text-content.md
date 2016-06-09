@@ -29,19 +29,24 @@ span Some <b>bold</b> text.
 span Some
   <b>bold</b>
   text.
+
+// 7
+span Some
+  | <b>bold</b>
+  | text.
 ```
 
 *Result:*
 ``` html
-// 1. & 2.
+// 1. - 2.
 <b>Bold</b>
 
-// 3. & 4.
+// 3. - 4.
 <span>
   <b>Bold</b>
 </span>
 
-// 5. & 6.
+// 5. - 7.
 <span>
   Some
   <b>bold</b>
