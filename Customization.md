@@ -62,11 +62,11 @@ $m->setup->compressCode = TRUE;
 // Compress text
 $m->setup->compressText = TRUE;
 
-// Finall code indentation character
-$m->setup->finallCodeIndentation = "spaces";
+// Finall code indentation character - spaces|tabs
+$m->setup->finallCodeIndentation = 'spaces';
 
-// Indent method you will use in code 1 = spaces, 2 = tabulators, 3 = combined
-$m->setup->indentMethod = 2;
+// Indent method you will use in code spaces|tabs|combined=default
+$m->setup->indentMethod = 'spaces';
 
 // Prefer xhtml
 $m->setup->preferXhtml = TRUE;
