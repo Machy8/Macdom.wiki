@@ -35,6 +35,14 @@ Macros in Macdom are "prearranged code". All default macros are in the *CoreMacr
 
 `<meta name="viewport" content="width=device-width">`
 
+**index-follow**
+
+`<meta name="robots" content="index, follow">`
+
+**no-index-follow**
+
+`<meta name="robots" content="noindex, nofollow">`
+
 **fb** *title Short title*
 
 `<meta property="og:title" content="Short title">`
