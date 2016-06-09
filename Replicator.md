@@ -14,7 +14,7 @@ If there is only @ at the begining of the actual compiled line then its content 
 
 *Example:*
 ````
-@ div .block
+@ div .block |
 First
 Second
 Third
@@ -29,7 +29,7 @@ Replicator also allows you to use variables in the registered content. Each "var
 
 *Example:*
 ````
-@ div #[@] .block
+@ div #[@] .block |
 [first] First
 [second] Second
 [third] Third
@@ -44,7 +44,7 @@ If there is more than one "variable place" then "replacements" must be in that o
 
 *Example:*
 ````
-@ div #[@] .block[@]
+@ div #[@] .block[@] |
 [first] [1] First
 [second] [2] Second
 [third] [3] Third
@@ -60,7 +60,7 @@ If the registered line has a selector then the line is replicated only if there 
 
 *Example:*
 ````
-@block div .block
+@block div .block |
 block First
 Second
 block Third
@@ -76,7 +76,7 @@ Destructor is used when we want to deregister line content and it must be on the
 
 *Example:*
 ````
-@ div .registered
+@ div .registered |
 Text inside 1
 Text inside 2
 /@
@@ -93,7 +93,7 @@ Just a text
 ###Combination
 ````
 @ div .a
-@block div .b
+@block div .b |
 A1
 block B1
 A2
@@ -109,8 +109,8 @@ block B2
 ###With different levels
 ````
 @panel div .panel
-    @ h1 .title
-    @about p .text
+    @ h1 .title |
+    @about p .text |
 panel
    Title 1
    about Text 1
