@@ -16,7 +16,7 @@ Macdom is an HTML preprocessor that works like a filter so you can use it in any
 html
 head
 	utf-8
-	viewport width=device-width
+	viewport
 	favicon includes/favicon.ico
 	title Macdom example
 body
@@ -27,16 +27,16 @@ body
 		[yahoo] Yahoo
 		[github] Github	
 	div #wrapper Some text <b>here</b>.
-	js-async //code.jquery.com/jquery-1.12.0.min.js
+	https://www.code.jquery.com/jquery-1.12.0.min.js async
 ````
 ###Result
 ```` html
 <!DOCTYPE html>
 <html>
 	<head>
-		<meta charset="utf-8" />
-		<meta content="width=device-width" name="viewport" />
-		<link rel="shortcut icon" href="includes/favicon.ico" />
+		<meta charset="utf-8">
+		<meta content="width=device-width" name="viewport">
+		<link rel="shortcut icon" href="includes/favicon.ico">
 		<title>Macdom example</title>
 	</head>
 	<body>
@@ -49,7 +49,7 @@ body
 		<div id="wrapper">
 			Some text <b>here</b>.
 		</div>
-		<script async="" type="text/javascript" src="//code.jquery.com/jquery-1.12.0.min.js"></script>
+		<script async="" type="text/javascript" src="https://www.code.jquery.com/jquery-1.12.0.min.js"></script>
 	</body>
 </html>
 ````
