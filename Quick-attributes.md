@@ -8,6 +8,7 @@ The number and order of quick attributes is given by settings in the *ElementsSe
 * **a** - href, target, role
 * **abbr** - title
 * **audio** - src
+* **base** - href
 * **bdo** - dir
 * **button** - type, value
 * **canvas** - width, height
