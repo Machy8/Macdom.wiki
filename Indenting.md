@@ -1,4 +1,4 @@
-Levels in Macdom are used to define whether the tag is nested in another or not.
+Indenting in Macdom is used to define whether the tag is nested in another or not.
 
 ##Defining levels
 **Three methods**
