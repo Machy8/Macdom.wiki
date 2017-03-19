@@ -1,6 +1,6 @@
 Macros in Macdom are "prearranged code". All default macros are in the *CoreMacros.php* in the *Macros* folder. If you want to add your own macro, you can add another via [function](https://github.com/Machy8/Macdom/wiki/Customization#macros).
 
-##Default macros
+## Default macros
 
 | Input                         | Output                                                             |
 |-------------------------------|--------------------------------------------------------------------|
