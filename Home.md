@@ -1,7 +1,7 @@
 #About
 Macdom is an HTML preprocessor that works like a filter so you can use it in any template engine and implement it into already existing project.
 
-##Try it!
+## Try it!
 * Forget on close tags and brackets => use levels
 * Use shortcuts for class, id and data attributes
 * Write text wherever you want and however you want
@@ -10,7 +10,7 @@ Macdom is an HTML preprocessor that works like a filter so you can use it in any
  * Explore and use macros
  * Write your code more flexible with replicator
 
-##Sample
+## Sample
 ```` Slim
 !5
 html
@@ -29,7 +29,7 @@ body
 	div #wrapper Some text <b>here</b>.
 	https://www.code.jquery.com/jquery-1.12.0.min.js async
 ````
-###Result
+### Result
 ```` html
 <!DOCTYPE html>
 <html>
