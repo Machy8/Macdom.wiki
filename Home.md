@@ -6,9 +6,9 @@ Macdom is an HTML preprocessor that works like a filter so you can use it in any
 * Use shortcuts for id, class and data attributes
 * Use plain text in your files wherever you want, however you want
 * Write your code more flexibly with:
- * Quick Attributes, for the most common attributes
- * Macros
- * Replicator
+   * Quick Attributes, for the most common attributes
+   * Macros
+   * Replicator
 
 ## Sample
 ```` Slim
