@@ -1,4 +1,4 @@
-#About
+# About
 Macdom is an HTML preprocessor that works like a filter so you can use it in any template engine and implement it into already existing project.
 
 ## Try it!
